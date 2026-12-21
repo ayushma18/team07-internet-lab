@@ -7,7 +7,7 @@ All lab configs and reports live here. One repository per group (keep it **priva
 
 | Name | Roll number | Role |
 |------|-------------|------|
-| Anuj Poudel | PUL079BCT019 | Member |
+| Anuj Paudel | PUL079BCT019 | Member |
 | Ashish Pandey | PUL079BCT023 | Member |
 | Ayushma Pudasaini | PUL079BCT030 | Member |
 
