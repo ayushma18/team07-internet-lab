@@ -1,0 +1,9 @@
+# Never commit VM disks or secrets
+VMs/
+*.vdi
+*.vbox
+*.vbox-prev
+*.iso
+.env
+*.key
+*.pem

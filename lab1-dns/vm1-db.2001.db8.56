@@ -1,0 +1,9 @@
+$TTL 3600
+@   IN  SOA ns1.team07.bct.lab. admin.team07.bct.lab. (
+        2026121401 3600 900 1209600 300 )
+    IN  NS   ns1.team07.bct.lab.
+    IN  NS   ns2.team07.bct.lab.
+0.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0  IN  PTR  ns1.team07.bct.lab.   ; ::10
+1.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0  IN  PTR  ns2.team07.bct.lab.   ; ::11
+0.2.0.0.0.0.0.0.0.0.0.0.0.0.0.0  IN  PTR  web.team07.bct.lab.   ; ::20
+0.3.0.0.0.0.0.0.0.0.0.0.0.0.0.0  IN  PTR  mail.team07.bct.lab.  ; ::30

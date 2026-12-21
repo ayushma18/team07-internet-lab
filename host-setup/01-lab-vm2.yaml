@@ -1,0 +1,22 @@
+# /etc/netplan/01-lab.yaml  (VM2 = ns2.team07.bct.lab, the clone)
+# After cloning VM1, replace VM1's netplan with this one on VM2.
+network:
+  version: 2
+  ethernets:
+    enp0s3:                 # NAT: Internet and default route
+      dhcp4: true
+    enp0s8:                 # host-only: the lab network, no gateway
+      addresses:
+        - 192.168.56.11/24    # ns2
+        - 2001:db8:56::11/64  # ns2 (IPv6)
+      nameservers:
+        addresses: [192.168.56.10, "2001:db8:56::10"]
+        search: [team07.bct.lab]
+
+# After copying on VM2:
+#   sudo chmod 600 /etc/netplan/01-lab.yaml
+#   sudo netplan try
+#   sudo hostnamectl set-hostname ns2.team07.bct.lab
+#   # give the clone its own identity:
+#   sudo rm /etc/machine-id && sudo systemd-machine-id-setup
+#   sudo rm /etc/ssh/ssh_host_* && sudo dpkg-reconfigure openssh-server

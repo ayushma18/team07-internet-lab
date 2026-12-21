@@ -1,0 +1,48 @@
+# Lab 1 dig verification outputs (team07)
+
+$ dig @192.168.56.10 www.team07.bct.lab
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> @192.168.56.10 www.team07.bct.lab
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 33267
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 26d1032af6da0a00010000006b20109e65a2235be049a59b (good)
+;; QUESTION SECTION:
+;www.team07.bct.lab.		IN	A
+
+;; ANSWER SECTION:
+www.team07.bct.lab.	3600	IN	CNAME	web.team07.bct.lab.
+web.team07.bct.lab.	3600	IN	A	192.168.56.20
+
+;; Query time: 0 msec
+;; SERVER: 192.168.56.10#53(192.168.56.10) (UDP)
+;; WHEN: Mon Dec 14 15:51:58 UTC 2026
+;; MSG SIZE  rcvd: 109
+
+
+
+$ dig @192.168.56.10 team07.bct.lab MX +short
+10 mail.team07.bct.lab.
+
+
+$ dig @192.168.56.10 -x 192.168.56.30 +short
+mail.team07.bct.lab.
+
+
+$ dig @192.168.56.10 www.team07.bct.lab AAAA +short
+web.team07.bct.lab.
+2001:db8:56::20
+
+
+$ dig @2001:db8:56::10 -x 2001:db8:56::30 +short
+mail.team07.bct.lab.
+
+
+$ dig @192.168.56.11 team07.bct.lab SOA +short
+ns1.team07.bct.lab. admin.team07.bct.lab. 2026121401 3600 900 1209600 300
+

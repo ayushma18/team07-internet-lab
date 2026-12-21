@@ -1,0 +1,54 @@
+#cloud-config
+autoinstall:
+  version: 1
+  locale: en_US.UTF-8
+  keyboard:
+    layout: us
+  identity:
+    realname: Ayushma
+    hostname: ns1
+    username: ayushma
+    # Set your own password hash here. Generate it with:  openssl passwd -6
+    # (Do NOT commit a real password/hash to Git.)
+    password: "$6$REPLACE_WITH_YOUR_OWN_SHA512_CRYPT_HASH"
+  ssh:
+    install-server: true
+    allow-pw: true
+  network:
+    version: 2
+    ethernets:
+      nat0:
+        match:
+          macaddress: "08:00:27:e6:8d:b3"   # NAT: Internet + default route
+        set-name: enp0s3
+        dhcp4: true
+      lab0:
+        match:
+          macaddress: "08:00:27:32:9e:72"   # host-only: the lab network
+        set-name: enp0s8
+        dhcp4: false
+        addresses:
+          - 192.168.56.10/24
+          - 192.168.56.20/24
+          - 192.168.56.30/24
+          - 2001:db8:56::10/64
+          - 2001:db8:56::20/64
+          - 2001:db8:56::30/64
+        nameservers:
+          addresses: [192.168.56.10, "2001:db8:56::10"]
+          search: [team07.bct.lab]
+  packages:
+    - git
+    - curl
+    - bind9-dnsutils
+    - net-tools
+    - ufw
+    - tree
+    - docker.io
+    - docker-compose-v2
+  late-commands:
+    - curtin in-target --target=/target -- usermod -aG docker ayushma
+    - curtin in-target --target=/target -- systemctl enable docker
+    - curtin in-target --target=/target -- systemctl enable ssh
+    - "echo 'ns1.team07.bct.lab' > /target/etc/hostname"
+    - curtin in-target --target=/target -- bash -c "ufw allow OpenSSH; ufw --force enable || true"

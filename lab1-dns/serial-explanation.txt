@@ -1,0 +1,8 @@
+Lab 1 deliverable - what happens if you change a record but forget to raise the serial:
+
+A secondary server decides whether to copy a zone by comparing the SOA serial number of its
+copy with the serial on the primary. If you edit a record on the primary but do not increase
+the serial, the secondary sees the same serial as before and concludes nothing changed, so it
+never pulls the new data and keeps serving the old record. Resolvers that cached the old answer
+also keep returning it until its TTL expires. The net effect is that your change silently has no
+effect on the secondary or on cached clients until the serial is bumped and the zone reloaded.

@@ -1,0 +1,20 @@
+//
+// Do any local configuration here
+//
+
+zone "team07.bct.lab" {
+    type primary;
+    file "/etc/bind/zones/db.team07.bct.lab";
+    allow-transfer { 192.168.56.11; };
+    also-notify { 192.168.56.11; };
+};
+zone "56.168.192.in-addr.arpa" {
+    type primary;
+    file "/etc/bind/zones/db.192.168.56";
+    allow-transfer { 192.168.56.11; };
+};
+zone "0.0.0.0.6.5.0.0.8.b.d.0.1.0.0.2.ip6.arpa" {
+    type primary;
+    file "/etc/bind/zones/db.2001.db8.56";
+    allow-transfer { 192.168.56.11; };
+};

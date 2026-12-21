@@ -1,0 +1,11 @@
+acl lab { 192.168.56.0/24; 2001:db8:56::/64; localhost; };
+options {
+    directory "/var/cache/bind";
+    recursion yes;
+    allow-recursion { lab; };
+    allow-query { any; };
+    forwarders { 1.1.1.1; 8.8.8.8; };
+    dnssec-validation auto;
+    listen-on { any; };
+    listen-on-v6 { any; };
+};

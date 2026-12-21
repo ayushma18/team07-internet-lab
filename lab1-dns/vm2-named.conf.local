@@ -1,0 +1,18 @@
+zone "team07.bct.lab" {
+    type secondary;
+    primaries { 192.168.56.10; };
+    file "/var/cache/bind/db.team07.bct.lab";
+};
+zone "56.168.192.in-addr.arpa" {
+    type secondary;
+    primaries { 192.168.56.10; };
+    file "/var/cache/bind/db.192.168.56";
+};
+zone "0.0.0.0.6.5.0.0.8.b.d.0.1.0.0.2.ip6.arpa" {
+    type secondary;
+    primaries { 192.168.56.10; };
+    file "/var/cache/bind/db.2001.db8.56";
+};//
+// Do any local configuration here
+//
+

@@ -1,0 +1,16 @@
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: zone team07.bct.lab/IN: Transfer started.
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: zone 56.168.192.in-addr.arpa/IN: Transfer started.
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: zone 0.0.0.0.6.5.0.0.8.b.d.0.1.0.0.2.ip6.arpa/IN: zone transfer deferred due to quota
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: 0x7541efd2a000: transfer of 'team07.bct.lab/IN' from 192.168.56.10#53: connected using 192.168.56.10#53
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: 0x7541efd2b400: transfer of '56.168.192.in-addr.arpa/IN' from 192.168.56.10#53: connected using 192.168.56.10#53
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: zone team07.bct.lab/IN: transferred serial 2026121401
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: zone 0.0.0.0.6.5.0.0.8.b.d.0.1.0.0.2.ip6.arpa/IN: Transfer started.
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: 0x7541efd2a000: transfer of 'team07.bct.lab/IN' from 192.168.56.10#53: Transfer status: success
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: 0x7541efd2a000: transfer of 'team07.bct.lab/IN' from 192.168.56.10#53: Transfer completed: 1 messages, 15 records, 403 bytes, 0.009 secs (44777 bytes/sec) (serial 2026121401)
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: 0x7541efd2a000: transfer of '0.0.0.0.6.5.0.0.8.b.d.0.1.0.0.2.ip6.arpa/IN' from 192.168.56.10#53: connected using 192.168.56.10#53
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: zone 56.168.192.in-addr.arpa/IN: transferred serial 2026121401
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: 0x7541efd2b400: transfer of '56.168.192.in-addr.arpa/IN' from 192.168.56.10#53: Transfer status: success
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: 0x7541efd2b400: transfer of '56.168.192.in-addr.arpa/IN' from 192.168.56.10#53: Transfer completed: 1 messages, 8 records, 257 bytes, 0.020 secs (12850 bytes/sec) (serial 2026121401)
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: zone 0.0.0.0.6.5.0.0.8.b.d.0.1.0.0.2.ip6.arpa/IN: transferred serial 2026121401
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: 0x7541efd2a000: transfer of '0.0.0.0.6.5.0.0.8.b.d.0.1.0.0.2.ip6.arpa/IN' from 192.168.56.10#53: Transfer status: success
+Dec 14 15:48:26 ns2.team07.bct.lab named[1968]: 0x7541efd2a000: transfer of '0.0.0.0.6.5.0.0.8.b.d.0.1.0.0.2.ip6.arpa/IN' from 192.168.56.10#53: Transfer completed: 1 messages, 8 records, 304 bytes, 0.024 secs (12666 bytes/sec) (serial 2026121401)

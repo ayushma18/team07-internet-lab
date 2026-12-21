@@ -1,0 +1,13 @@
+# Add these lines to the laptop's hosts file so the browser/Thunderbird can
+# find the VMs before Lab 1 DNS is ready.
+# Windows: C:\Windows\System32\drivers\etc\hosts  (edit as Administrator)
+# macOS/Linux: /etc/hosts
+
+192.168.56.10  ns1.team07.bct.lab
+192.168.56.20  www.team07.bct.lab web.team07.bct.lab intranet.team07.bct.lab
+192.168.56.30  mail.team07.bct.lab
+192.168.56.11  ns2.team07.bct.lab mail.team07b.bct.lab
+2001:db8:56::10  ns1.team07.bct.lab
+2001:db8:56::20  www.team07.bct.lab web.team07.bct.lab intranet.team07.bct.lab
+2001:db8:56::30  mail.team07.bct.lab
+2001:db8:56::11  ns2.team07.bct.lab mail.team07b.bct.lab
