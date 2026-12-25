@@ -1,4 +1,4 @@
-# team07-internet-lab
+# team11-internet-lab
 
 Internet and Intranet Laboratory (BCT, IOE Pulchowk Campus) — group repository.
 All lab configs and reports live here. One repository per group (keep it **private**).
