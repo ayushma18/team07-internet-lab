@@ -29,7 +29,7 @@ Your laptop: Intel i5-1335U (10 cores), 7.7 GB RAM, D: has ~90 GB free.
 
 ---
 
-## B. VM1 — ns1.team07.bct.lab
+## B. VM1 — ns1.team11.bct.lab
 
 - [ ] Create VM1: 2 vCPU, 2.5 GB RAM, 30 GB disk, storage on D:
       (either the VirtualBox GUI, or run `host-setup\create-vm1.ps1`)
@@ -37,11 +37,11 @@ Your laptop: Intel i5-1335U (10 cores), 7.7 GB RAM, D: has ~90 GB free.
 - [ ] Install Ubuntu Server 26.04 — **tick "Install OpenSSH server"**
 - [ ] Apply static host-only IPs: copy `host-setup\01-lab-vm1.yaml` to
       `/etc/bind/.../etc/netplan/01-lab.yaml`, then `sudo chmod 600 ...`,
-      `sudo netplan try`, `sudo hostnamectl set-hostname ns1.team07.bct.lab`
+      `sudo netplan try`, `sudo hostnamectl set-hostname ns1.team11.bct.lab`
 - [ ] Run `host-setup\vm1-bootstrap.sh` inside VM1 (apt tools + Docker + ufw)
 - [ ] Verify: `docker run --rm hello-world`, `docker compose version`, `sudo ufw status`
 
-## C. VM2 — ns2.team07.bct.lab  (clone of VM1)
+## C. VM2 — ns2.team11.bct.lab  (clone of VM1)
 
 - [ ] Shut VM1 down, **take a snapshot named "Lab 0 done"**
 - [ ] Clone VM1 (full clone, **generate new MAC addresses**), set RAM to 1 GB

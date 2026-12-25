@@ -2,7 +2,7 @@
 
 **Course:** Internet and Intranet Laboratory (BCT, IOE Pulchowk Campus)
 **Instructor:** Dr. Babu R. Dawadi
-**Group:** team07
+**Group:** team11
 **Repository:** _<paste your private GitHub/GitLab repo link here>_
 **Date of submission:** 2026-12-18
 
@@ -39,10 +39,10 @@ lab (DNS, web, Docker, mail, CMS, proxy, Packet Tracer) runs on. Concretely, we 
 | Host OS | Windows 11 Pro |
 | Hypervisor | Oracle VirtualBox 7.2 |
 | Server OS (both VMs) | Ubuntu Server 26.04.1 LTS |
-| Lab domain | `team07.bct.lab` |
+| Lab domain | `team11.bct.lab` |
 | Host-only network | `192.168.56.0/24` + `2001:db8:56::/64` |
-| **VM1 — `ns1.team07.bct.lab`** | `192.168.56.10` (+ `.20` web, `.30` mail) / `2001:db8:56::10` |
-| **VM2 — `ns2.team07.bct.lab`** | `192.168.56.11` / `2001:db8:56::11` |
+| **VM1 — `ns1.team11.bct.lab`** | `192.168.56.10` (+ `.20` web, `.30` mail) / `2001:db8:56::10` |
+| **VM2 — `ns2.team11.bct.lab`** | `192.168.56.11` / `2001:db8:56::11` |
 | Laptop (host, host-only side) | `192.168.56.1` |
 | VM resources (each) | 1 vCPU, 1024 MB RAM |
 
@@ -79,7 +79,7 @@ is real command output from the running VM.
 
 ```text
 $ hostnamectl --static
-ns1.team07.bct.lab
+ns1.team11.bct.lab
 
 $ date
 Fri Dec 18 09:23:45 AM UTC 2026
@@ -115,8 +115,8 @@ Docker version 29.1.3, build 29.1.3-0ubuntu4.1
 **DNS resolution working (dig against the local BIND server):**
 
 ```text
-$ dig @127.0.0.1 www.team07.bct.lab +short
-web.team07.bct.lab.
+$ dig @127.0.0.1 www.team11.bct.lab +short
+web.team11.bct.lab.
 192.168.56.20
 ```
 
@@ -135,7 +135,7 @@ Description: Ubuntu 26.04 ns1: NAT+hostonly, static .10/.20/.30 +IPv6,
              OpenSSH, Docker+compose, dig, ufw. Lab 0 complete.
 ```
 
-VM2 (`ns2`) was created the same way, with hostname `ns2.team07.bct.lab` and static
+VM2 (`ns2`) was created the same way, with hostname `ns2.team11.bct.lab` and static
 address `192.168.56.11` / `2001:db8:56::11` on `enp0s8` (see
 `host-setup/seed/vm2_autoinstall_user_data`).
 

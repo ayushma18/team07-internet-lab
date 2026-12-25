@@ -15,11 +15,11 @@ All lab configs and reports live here. One repository per group (keep it **priva
 
 | Item | Value |
 |------|-------|
-| Lab domain | `team07.bct.lab` |
-| Second mail domain | `team07b.bct.lab` |
+| Lab domain | `team11.bct.lab` |
+| Second mail domain | `team11b.bct.lab` |
 | Host-only network | `192.168.56.0/24` + `2001:db8:56::/64` |
-| VM1 `ns1.team07.bct.lab` | `192.168.56.10` (+ `.20` web, `.30` mail) / `2001:db8:56::10` |
-| VM2 `ns2.team07.bct.lab` | `192.168.56.11` / `2001:db8:56::11` |
+| VM1 `ns1.team11.bct.lab` | `192.168.56.10` (+ `.20` web, `.30` mail) / `2001:db8:56::10` |
+| VM2 `ns2.team11.bct.lab` | `192.168.56.11` / `2001:db8:56::11` |
 | Laptop (host) | `192.168.56.1` / `2001:db8:56::1` |
 | Server OS | Ubuntu Server 26.04 LTS |
 | Hypervisor | VirtualBox 7.x |

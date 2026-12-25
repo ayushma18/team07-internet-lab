@@ -1,4 +1,4 @@
-# /etc/netplan/01-lab.yaml  (VM1 = ns1.team07.bct.lab)
+# /etc/netplan/01-lab.yaml  (VM1 = ns1.team11.bct.lab)
 # Copy this into VM1 at /etc/netplan/01-lab.yaml
 # Check your interface names first with:  ip -br a
 # (often enp0s3 = NAT, enp0s8 = host-only). Rename below if yours differ.
@@ -17,9 +17,9 @@ network:
         - 2001:db8:56::30/64  # mail
       nameservers:
         addresses: [192.168.56.10, "2001:db8:56::10"]
-        search: [team07.bct.lab]
+        search: [team11.bct.lab]
 
 # After copying:
 #   sudo chmod 600 /etc/netplan/01-lab.yaml
 #   sudo netplan try        # auto-rolls back if you lose the connection
-#   sudo hostnamectl set-hostname ns1.team07.bct.lab
+#   sudo hostnamectl set-hostname ns1.team11.bct.lab
